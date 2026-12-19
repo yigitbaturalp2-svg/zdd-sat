@@ -1,0 +1,12 @@
+[package]
+name = "zddsat"
+version = "0.1.0"
+edition = "2024"
+description = "ZDD ile klauz kümesi tutan Davis-Putnam (ZRes) SAT çözücüsü ve deney düzeneği"
+license = "MIT"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+debug = false
